@@ -1,3 +1,5 @@
+# Zammad for WordPress
+
 This plugin helps you embed Zammad Chats & Forms into your WordPress site and gives you Access to the Zammad API if required.
 It is based on WordPress best practise, keeping your workplace clean by using functions, hooks and filters instead of cluttered dashboard pages.
 
