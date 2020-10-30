@@ -8,7 +8,7 @@ I recommend you install the package as a Composer dependency:
 
 `composer require ouun/zammad-wp`
 
-But you can also download the package and install it as a regular WordPress Plugin.
+But you can also [download the lastest version](https://github.com/ouun/zammad-wp/releases/latest/download/zammad-wp.zip) and install it as a regular WordPress Plugin.
 
 ## Prepare
 
