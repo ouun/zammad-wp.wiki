@@ -1,4 +1,4 @@
-HTML Forms is an easy and powerful plugin to build custom forms. Zammad WP supports the free and premium version since version 0.8.0 and adds another action `Create Zammad Ticket` to individual forms. You can embed forms via shortcodes, editor blocks or code. Additionally Zammad WP supports your custom HTML forms as fallback for the Zammad Live-Chat. So you can add additional fields there, too.
+[HTML Forms](https://github.com/ibericode/html-forms) is an easy and powerful plugin to build custom forms. Zammad WP supports the free and premium version since version 0.8.0 and adds another action `Create Zammad Ticket` to individual forms. You can embed forms via shortcodes, editor blocks or code. Additionally Zammad WP supports your custom HTML forms as fallback for the Zammad Live-Chat. So you can add additional fields there, too.
 
 ## Requirements
 As this integration uses the Zammad API, you need to define authentification values as decribed [here](https://github.com/ouun/zammad-wp/wiki/Zammad-for-WordPress).
