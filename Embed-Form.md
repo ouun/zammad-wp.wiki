@@ -1,7 +1,7 @@
-## Zammad Forms
-Embedding forms is quite similar to embedding a chat. However there are some differences you need to take care of:
+## Zammad native Forms
+Embedding Zammad native form is quite similar to embedding a chat. However there are some differences you need to take care of:
 
-- Zammad currently only supports one single form. Sadly there are no topics, yet.
+- Zammad currently only supports one single form without custom fields. But since version 0.8.0 [Zammad WP has a neat alternative](https://github.com/ouun/zammad-wp/wiki/Integration:-HTML-Forms-by-Ibericode)!
 - An element in the DOM is required. It is either the modal trigger, or the form loads within that. This is described in more detail below.
 
 ### Embed a form
