@@ -46,7 +46,7 @@ add_filter('zammad_wp:hf_action:user_fields', function ($fields, $subscription) 
 }, 10, 2);
 ```
 
-## Custom field as Chat Fallback
+## Custom FORM as Chat Fallback
 Zammad WP extends the native Zammad functionality e.g. with a fallback form in the live-chat, if no agent is online or the user waited too long. By default Zammad WP uses the default Form you can set up in your Zammad settings. However that form is very limited, e.g. you can not add additional fields.
 To overcome the limitations, you can define your own HTML which is displayed as fallback. This includes a custom HTML Form:
 
